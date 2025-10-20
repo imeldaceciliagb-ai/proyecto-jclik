@@ -1,0 +1,58 @@
+{
+  "title": "MATERIAS PRIMAS Y ELEMENTOS",
+  "author": "CECILIA GARCÍA (DOCENTE), GABRIELA LÓPEZ (DOCENTE), MARÍA PEREZ (ASISTENTE EDUCATIVO)",
+  "school": "UNIVERSIDAD DE SONORA (CABORCA)",
+  "date": "10/10/25",
+  "langCodes": [
+    "es"
+  ],
+  "languages": {
+    "es": "español"
+  },
+  "areaCodes": [
+    "exp"
+  ],
+  "areas": {
+    "es": "Ciencias experimentales"
+  },
+  "levelCodes": [
+    "PRI"
+  ],
+  "levels": {
+    "es": "Primaria (6-12)"
+  },
+  "description": {
+    "es": "ACTIVIDAD DE REFUERZO PARA EL TEMA DE MATERIAS PRIMAS"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "materias_primas_y_elementos.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 7,
+  "mediaFiles": 12,
+  "totalSize": 532062,
+  "files": [
+    "algodon.jpg",
+    "cadena-resized.jpg",
+    "favicon.ico",
+    "fresas-resized.jpg",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "materias_primas_concepto-resized.jpg",
+    "materias_primas_y_elementos.jclic",
+    "materias_primas_y_elementos.jclic.js",
+    "mermelada-resized.jpg",
+    "oro.jpg",
+    "playera_de_algodon-resized.jpg",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
